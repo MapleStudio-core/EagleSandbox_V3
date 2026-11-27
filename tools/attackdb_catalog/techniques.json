@@ -1,0 +1,3112 @@
+{
+ "T1001": [
+  "Command and Control",
+  "Data Obfuscation",
+  "medium"
+ ],
+ "T1001.001": [
+  "Command and Control",
+  "Data Obfuscation: Junk Data",
+  "medium"
+ ],
+ "T1001.002": [
+  "Command and Control",
+  "Data Obfuscation: Steganography",
+  "medium"
+ ],
+ "T1001.003": [
+  "Command and Control",
+  "Data Obfuscation: Protocol Impersonation",
+  "medium"
+ ],
+ "T1003": [
+  "Credential Access",
+  "OS Credential Dumping",
+  "critical"
+ ],
+ "T1003.001": [
+  "Credential Access",
+  "OS Credential Dumping: LSASS Memory",
+  "critical"
+ ],
+ "T1003.002": [
+  "Credential Access",
+  "OS Credential Dumping: Security Account Manager",
+  "critical"
+ ],
+ "T1003.003": [
+  "Credential Access",
+  "OS Credential Dumping: NTDS",
+  "critical"
+ ],
+ "T1003.004": [
+  "Credential Access",
+  "OS Credential Dumping: LSA Secrets",
+  "critical"
+ ],
+ "T1003.005": [
+  "Credential Access",
+  "OS Credential Dumping: Cached Domain Credentials",
+  "critical"
+ ],
+ "T1003.006": [
+  "Credential Access",
+  "OS Credential Dumping: DCSync",
+  "critical"
+ ],
+ "T1003.007": [
+  "Credential Access",
+  "OS Credential Dumping: Proc Filesystem",
+  "critical"
+ ],
+ "T1003.008": [
+  "Credential Access",
+  "OS Credential Dumping: /etc/passwd and /etc/shadow",
+  "critical"
+ ],
+ "T1003.009": [
+  "Credential Access",
+  "OS Credential Dumping: LSASS Memory via Silent Process Exit",
+  "critical"
+ ],
+ "T1005": [
+  "Collection",
+  "Data from Local System",
+  "medium"
+ ],
+ "T1006": [
+  "Defense Evasion",
+  "Direct Volume Access",
+  "high"
+ ],
+ "T1007": [
+  "Discovery",
+  "System Service Discovery",
+  "low"
+ ],
+ "T1008": [
+  "Command and Control",
+  "Fallback Channels",
+  "medium"
+ ],
+ "T1010": [
+  "Discovery",
+  "Application Window Discovery",
+  "low"
+ ],
+ "T1011": [
+  "Exfiltration",
+  "Exfiltration Over Bluetooth",
+  "medium"
+ ],
+ "T1012": [
+  "Discovery",
+  "Query Registry",
+  "low"
+ ],
+ "T1014": [
+  "Defense Evasion",
+  "Rootkit",
+  "critical"
+ ],
+ "T1016": [
+  "Discovery",
+  "System Network Configuration Discovery",
+  "low"
+ ],
+ "T1016.001": [
+  "Discovery",
+  "System Network Configuration Discovery: Internet Connection Discovery",
+  "low"
+ ],
+ "T1016.002": [
+  "Discovery",
+  "System Network Configuration Discovery: Wi-Fi Discovery",
+  "low"
+ ],
+ "T1018": [
+  "Discovery",
+  "Remote System Discovery",
+  "low"
+ ],
+ "T1020": [
+  "Exfiltration",
+  "Automated Exfiltration",
+  "high"
+ ],
+ "T1020.001": [
+  "Exfiltration",
+  "Automated Exfiltration: Traffic Duplication",
+  "medium"
+ ],
+ "T1021": [
+  "Lateral Movement",
+  "Remote Services",
+  "high"
+ ],
+ "T1021.001": [
+  "Lateral Movement",
+  "Remote Services: Remote Desktop Protocol",
+  "high"
+ ],
+ "T1021.002": [
+  "Lateral Movement",
+  "Remote Services: SMB/Windows Admin Shares",
+  "high"
+ ],
+ "T1021.003": [
+  "Lateral Movement",
+  "Remote Services: Distributed Component Object Model",
+  "high"
+ ],
+ "T1021.004": [
+  "Lateral Movement",
+  "Remote Services: SSH",
+  "high"
+ ],
+ "T1021.005": [
+  "Lateral Movement",
+  "Remote Services: VNC",
+  "medium"
+ ],
+ "T1021.006": [
+  "Lateral Movement",
+  "Remote Services: Windows Remote Management",
+  "high"
+ ],
+ "T1021.007": [
+  "Lateral Movement",
+  "Remote Services: Cloud Services",
+  "high"
+ ],
+ "T1021.008": [
+  "Lateral Movement",
+  "Remote Services: Direct Cloud VM Connections",
+  "high"
+ ],
+ "T1025": [
+  "Collection",
+  "Data from Removable Media",
+  "medium"
+ ],
+ "T1027": [
+  "Defense Evasion",
+  "Obfuscated Files or Information",
+  "medium"
+ ],
+ "T1027.001": [
+  "Defense Evasion",
+  "Obfuscated Files or Information: Binary Padding",
+  "low"
+ ],
+ "T1027.002": [
+  "Defense Evasion",
+  "Obfuscated Files or Information: Software Packing",
+  "medium"
+ ],
+ "T1027.003": [
+  "Defense Evasion",
+  "Obfuscated Files or Information: Steganography",
+  "low"
+ ],
+ "T1027.004": [
+  "Defense Evasion",
+  "Obfuscated Files or Information: Compile After Delivery",
+  "high"
+ ],
+ "T1027.005": [
+  "Defense Evasion",
+  "Obfuscated Files or Information: Indicator Removal from Tools",
+  "medium"
+ ],
+ "T1027.006": [
+  "Defense Evasion",
+  "Obfuscated Files or Information: HTML Smuggling",
+  "medium"
+ ],
+ "T1027.007": [
+  "Defense Evasion",
+  "Obfuscated Files or Information: Dynamic API Resolution",
+  "high"
+ ],
+ "T1027.008": [
+  "Defense Evasion",
+  "Obfuscated Files or Information: Stripped Payloads",
+  "low"
+ ],
+ "T1027.009": [
+  "Defense Evasion",
+  "Obfuscated Files or Information: Embedded Payloads",
+  "medium"
+ ],
+ "T1027.010": [
+  "Defense Evasion",
+  "Obfuscated Files or Information: Command Obfuscation",
+  "medium"
+ ],
+ "T1027.011": [
+  "Defense Evasion",
+  "Obfuscated Files or Information: Fileless Storage",
+  "high"
+ ],
+ "T1029": [
+  "Exfiltration",
+  "Scheduled Transfer",
+  "low"
+ ],
+ "T1030": [
+  "Exfiltration",
+  "Data Transfer Size Limits",
+  "low"
+ ],
+ "T1033": [
+  "Discovery",
+  "System Owner/User Discovery",
+  "low"
+ ],
+ "T1036": [
+  "Defense Evasion",
+  "Masquerading",
+  "medium"
+ ],
+ "T1036.001": [
+  "Defense Evasion",
+  "Masquerading: Invalid Code Signature",
+  "high"
+ ],
+ "T1036.002": [
+  "Defense Evasion",
+  "Masquerading: Right-to-Left Override",
+  "medium"
+ ],
+ "T1036.003": [
+  "Defense Evasion",
+  "Masquerading: Rename System Utilities",
+  "high"
+ ],
+ "T1036.004": [
+  "Defense Evasion",
+  "Masquerading: Masquerade Task or Service",
+  "high"
+ ],
+ "T1036.005": [
+  "Defense Evasion",
+  "Masquerading: Match Legitimate Name or Location",
+  "medium"
+ ],
+ "T1036.006": [
+  "Defense Evasion",
+  "Masquerading: Space after Filename",
+  "low"
+ ],
+ "T1036.007": [
+  "Defense Evasion",
+  "Masquerading: Double File Extension",
+  "medium"
+ ],
+ "T1036.008": [
+  "Defense Evasion",
+  "Masquerading: Masquerade File Type",
+  "medium"
+ ],
+ "T1037": [
+  "Persistence",
+  "Boot or Logon Initialization Scripts",
+  "high"
+ ],
+ "T1037.001": [
+  "Persistence",
+  "Boot or Logon Initialization Scripts: Logon Script (Windows)",
+  "high"
+ ],
+ "T1037.002": [
+  "Persistence",
+  "Boot or Logon Initialization Scripts: Logon Script (Mac)",
+  "medium"
+ ],
+ "T1037.003": [
+  "Persistence",
+  "Boot or Logon Initialization Scripts: Network Logon Script",
+  "medium"
+ ],
+ "T1037.004": [
+  "Persistence",
+  "Boot or Logon Initialization Scripts: RC Scripts",
+  "medium"
+ ],
+ "T1039": [
+  "Collection",
+  "Data from Network Shared Drive",
+  "medium"
+ ],
+ "T1040": [
+  "Credential Access",
+  "Network Sniffing",
+  "high"
+ ],
+ "T1041": [
+  "Exfiltration",
+  "Exfiltration Over C2 Channel",
+  "high"
+ ],
+ "T1046": [
+  "Discovery",
+  "Network Service Discovery",
+  "medium"
+ ],
+ "T1047": [
+  "Execution",
+  "Windows Management Instrumentation",
+  "medium"
+ ],
+ "T1048": [
+  "Exfiltration",
+  "Exfiltration Over Alternative Protocol",
+  "high"
+ ],
+ "T1048.001": [
+  "Exfiltration",
+  "Exfiltration Over Alternative Protocol: Exfiltration Over Symmetric Encrypted Non-C2 Protocol",
+  "high"
+ ],
+ "T1048.002": [
+  "Exfiltration",
+  "Exfiltration Over Alternative Protocol: Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+  "high"
+ ],
+ "T1048.003": [
+  "Exfiltration",
+  "Exfiltration Over Alternative Protocol: Exfiltration Over Unencrypted Non-C2 Protocol",
+  "medium"
+ ],
+ "T1049": [
+  "Discovery",
+  "System Network Connections Discovery",
+  "low"
+ ],
+ "T1052": [
+  "Exfiltration",
+  "Exfiltration Over Physical Medium",
+  "high"
+ ],
+ "T1052.001": [
+  "Exfiltration",
+  "Exfiltration Over Physical Medium: Exfiltration over USB",
+  "high"
+ ],
+ "T1053": [
+  "Execution",
+  "Scheduled Task/Job",
+  "high"
+ ],
+ "T1053.002": [
+  "Execution",
+  "Scheduled Task/Job: At",
+  "medium"
+ ],
+ "T1053.003": [
+  "Execution",
+  "Scheduled Task/Job: Cron",
+  "low"
+ ],
+ "T1053.005": [
+  "Execution",
+  "Scheduled Task/Job: Scheduled Task",
+  "high"
+ ],
+ "T1053.006": [
+  "Execution",
+  "Scheduled Task/Job: Systemd Timers",
+  "medium"
+ ],
+ "T1053.007": [
+  "Execution",
+  "Scheduled Task/Job: Container Orchestration Job",
+  "medium"
+ ],
+ "T1055": [
+  "Privilege Escalation",
+  "Process Injection",
+  "critical"
+ ],
+ "T1055.001": [
+  "Privilege Escalation",
+  "Process Injection: Dynamic-link Library Injection",
+  "critical"
+ ],
+ "T1055.002": [
+  "Privilege Escalation",
+  "Process Injection: Portable Executable Injection",
+  "critical"
+ ],
+ "T1055.003": [
+  "Privilege Escalation",
+  "Process Injection: Thread Execution Hijacking",
+  "critical"
+ ],
+ "T1055.004": [
+  "Privilege Escalation",
+  "Process Injection: Asynchronous Procedure Call",
+  "critical"
+ ],
+ "T1055.005": [
+  "Privilege Escalation",
+  "Process Injection: Thread Local Storage",
+  "high"
+ ],
+ "T1055.006": [
+  "Privilege Escalation",
+  "Process Injection: Ptrace System Calls",
+  "high"
+ ],
+ "T1055.007": [
+  "Privilege Escalation",
+  "Process Injection: Ptrace Code Injection",
+  "high"
+ ],
+ "T1055.008": [
+  "Privilege Escalation",
+  "Process Injection: Cross-Process Memory Injection",
+  "critical"
+ ],
+ "T1055.011": [
+  "Privilege Escalation",
+  "Process Injection: Extra Window Memory Injection",
+  "high"
+ ],
+ "T1055.012": [
+  "Privilege Escalation",
+  "Process Injection: Process Hollowing",
+  "critical"
+ ],
+ "T1055.013": [
+  "Privilege Escalation",
+  "Process Injection: Process Doppelgänging",
+  "critical"
+ ],
+ "T1055.014": [
+  "Privilege Escalation",
+  "Process Injection: Virtual Address Descriptor Hijacking",
+  "critical"
+ ],
+ "T1056": [
+  "Credential Access",
+  "Input Capture",
+  "high"
+ ],
+ "T1056.001": [
+  "Credential Access",
+  "Input Capture: Keylogging",
+  "high"
+ ],
+ "T1056.002": [
+  "Credential Access",
+  "Input Capture: GUI Input Capture",
+  "high"
+ ],
+ "T1056.003": [
+  "Credential Access",
+  "Input Capture: Web Portal Capture",
+  "medium"
+ ],
+ "T1056.004": [
+  "Credential Access",
+  "Input Capture: Credential API Hooking",
+  "high"
+ ],
+ "T1057": [
+  "Discovery",
+  "Process Discovery",
+  "low"
+ ],
+ "T1059": [
+  "Execution",
+  "Command and Scripting Interpreter",
+  "high"
+ ],
+ "T1059.001": [
+  "Execution",
+  "Command and Scripting Interpreter: PowerShell",
+  "high"
+ ],
+ "T1059.002": [
+  "Execution",
+  "Command and Scripting Interpreter: AppleScript",
+  "medium"
+ ],
+ "T1059.003": [
+  "Execution",
+  "Command and Scripting Interpreter: Windows Command Shell",
+  "high"
+ ],
+ "T1059.004": [
+  "Execution",
+  "Command and Scripting Interpreter: Unix Shell",
+  "medium"
+ ],
+ "T1059.005": [
+  "Execution",
+  "Command and Scripting Interpreter: Visual Basic",
+  "medium"
+ ],
+ "T1059.006": [
+  "Execution",
+  "Command and Scripting Interpreter: Python",
+  "medium"
+ ],
+ "T1059.007": [
+  "Execution",
+  "Command and Scripting Interpreter: JavaScript",
+  "medium"
+ ],
+ "T1059.008": [
+  "Execution",
+  "Command and Scripting Interpreter: Network Device CLI",
+  "medium"
+ ],
+ "T1068": [
+  "Privilege Escalation",
+  "Exploitation for Privilege Escalation",
+  "critical"
+ ],
+ "T1069": [
+  "Discovery",
+  "Permission Groups Discovery",
+  "low"
+ ],
+ "T1069.001": [
+  "Discovery",
+  "Permission Groups Discovery: Local Groups",
+  "low"
+ ],
+ "T1069.002": [
+  "Discovery",
+  "Permission Groups Discovery: Domain Groups",
+  "low"
+ ],
+ "T1069.003": [
+  "Discovery",
+  "Permission Groups Discovery: Cloud Groups",
+  "low"
+ ],
+ "T1070": [
+  "Defense Evasion",
+  "Indicator Removal",
+  "medium"
+ ],
+ "T1070.001": [
+  "Defense Evasion",
+  "Indicator Removal: Clear Windows Event Logs",
+  "high"
+ ],
+ "T1070.002": [
+  "Defense Evasion",
+  "Indicator Removal: Clear Linux or Mac System Logs",
+  "medium"
+ ],
+ "T1070.003": [
+  "Defense Evasion",
+  "Indicator Removal: Clear Command History",
+  "medium"
+ ],
+ "T1070.004": [
+  "Defense Evasion",
+  "Indicator Removal: File Deletion",
+  "medium"
+ ],
+ "T1070.005": [
+  "Defense Evasion",
+  "Indicator Removal: Network Share Connection Removal",
+  "low"
+ ],
+ "T1070.006": [
+  "Defense Evasion",
+  "Indicator Removal: Timestomp",
+  "medium"
+ ],
+ "T1070.007": [
+  "Defense Evasion",
+  "Indicator Removal: Network Share Connection Removal",
+  "low"
+ ],
+ "T1070.008": [
+  "Defense Evasion",
+  "Indicator Removal: Message Deletion",
+  "low"
+ ],
+ "T1071": [
+  "Command and Control",
+  "Application Layer Protocol",
+  "medium"
+ ],
+ "T1071.001": [
+  "Command and Control",
+  "Application Layer Protocol: Web Protocols",
+  "medium"
+ ],
+ "T1071.002": [
+  "Command and Control",
+  "Application Layer Protocol: File Transfer Protocols",
+  "medium"
+ ],
+ "T1071.003": [
+  "Command and Control",
+  "Application Layer Protocol: Mail Protocols",
+  "medium"
+ ],
+ "T1071.004": [
+  "Command and Control",
+  "Application Layer Protocol: DNS",
+  "medium"
+ ],
+ "T1072": [
+  "Execution",
+  "Software Deployment Tools",
+  "medium"
+ ],
+ "T1074": [
+  "Collection",
+  "Data Staged",
+  "medium"
+ ],
+ "T1074.001": [
+  "Collection",
+  "Data Staged: Local Data Staging",
+  "medium"
+ ],
+ "T1074.002": [
+  "Collection",
+  "Data Staged: Remote Data Staging",
+  "medium"
+ ],
+ "T1078": [
+  "Persistence",
+  "Valid Accounts",
+  "high"
+ ],
+ "T1078.001": [
+  "Initial Access",
+  "Valid Accounts: Default Accounts",
+  "high"
+ ],
+ "T1078.002": [
+  "Initial Access",
+  "Valid Accounts: Domain Accounts",
+  "high"
+ ],
+ "T1078.003": [
+  "Initial Access",
+  "Valid Accounts: Local Accounts",
+  "high"
+ ],
+ "T1078.004": [
+  "Initial Access",
+  "Valid Accounts: Cloud Accounts",
+  "high"
+ ],
+ "T1082": [
+  "Discovery",
+  "System Information Discovery",
+  "low"
+ ],
+ "T1083": [
+  "Discovery",
+  "File and Directory Discovery",
+  "low"
+ ],
+ "T1087": [
+  "Discovery",
+  "Account Discovery",
+  "low"
+ ],
+ "T1087.001": [
+  "Discovery",
+  "Account Discovery: Local Account",
+  "low"
+ ],
+ "T1087.002": [
+  "Discovery",
+  "Account Discovery: Domain Account",
+  "low"
+ ],
+ "T1087.003": [
+  "Discovery",
+  "Account Discovery: Email Account",
+  "low"
+ ],
+ "T1087.004": [
+  "Discovery",
+  "Account Discovery: Cloud Account",
+  "low"
+ ],
+ "T1090": [
+  "Command and Control",
+  "Proxy",
+  "medium"
+ ],
+ "T1090.001": [
+  "Command and Control",
+  "Proxy: Internal Proxy",
+  "medium"
+ ],
+ "T1090.002": [
+  "Command and Control",
+  "Proxy: External Proxy",
+  "medium"
+ ],
+ "T1090.003": [
+  "Command and Control",
+  "Proxy: Multi-hop Proxy",
+  "medium"
+ ],
+ "T1090.004": [
+  "Command and Control",
+  "Proxy: Domain Fronting",
+  "medium"
+ ],
+ "T1091": [
+  "Initial Access",
+  "Replication Through Removable Media",
+  "medium"
+ ],
+ "T1092": [
+  "Command and Control",
+  "Communication Through Removable Media",
+  "medium"
+ ],
+ "T1095": [
+  "Command and Control",
+  "Non-Application Layer Protocol",
+  "medium"
+ ],
+ "T1098": [
+  "Persistence",
+  "Account Manipulation",
+  "high"
+ ],
+ "T1098.001": [
+  "Persistence",
+  "Account Manipulation: Additional Cloud Credentials",
+  "medium"
+ ],
+ "T1098.002": [
+  "Persistence",
+  "Account Manipulation: Additional Email Delegate Permissions",
+  "medium"
+ ],
+ "T1098.003": [
+  "Persistence",
+  "Account Manipulation: Additional Cloud Roles",
+  "medium"
+ ],
+ "T1098.004": [
+  "Persistence",
+  "Account Manipulation: SSH Authorized Keys",
+  "high"
+ ],
+ "T1098.005": [
+  "Persistence",
+  "Account Manipulation: Device Registration",
+  "medium"
+ ],
+ "T1098.006": [
+  "Persistence",
+  "Account Manipulation: Additional Container Cluster Roles",
+  "medium"
+ ],
+ "T1102": [
+  "Command and Control",
+  "Web Service",
+  "medium"
+ ],
+ "T1102.001": [
+  "Command and Control",
+  "Web Service: Dead Drop Resolver",
+  "medium"
+ ],
+ "T1102.002": [
+  "Command and Control",
+  "Web Service: Bidirectional Communication",
+  "medium"
+ ],
+ "T1102.003": [
+  "Command and Control",
+  "Web Service: One-Way Communication",
+  "medium"
+ ],
+ "T1104": [
+  "Command and Control",
+  "Multi-Stage Channels",
+  "medium"
+ ],
+ "T1105": [
+  "Command and Control",
+  "Ingress Tool Transfer",
+  "medium"
+ ],
+ "T1106": [
+  "Execution",
+  "Native API",
+  "high"
+ ],
+ "T1108": [
+  "Defense Evasion",
+  "Redundant Access",
+  "medium"
+ ],
+ "T1110": [
+  "Credential Access",
+  "Brute Force",
+  "high"
+ ],
+ "T1110.001": [
+  "Credential Access",
+  "Brute Force: Password Guessing",
+  "high"
+ ],
+ "T1110.002": [
+  "Credential Access",
+  "Brute Force: Password Cracking",
+  "high"
+ ],
+ "T1110.003": [
+  "Credential Access",
+  "Brute Force: Password Spraying",
+  "high"
+ ],
+ "T1110.004": [
+  "Credential Access",
+  "Brute Force: Credential Stuffing",
+  "high"
+ ],
+ "T1111": [
+  "Credential Access",
+  "Multi-Factor Authentication Interception",
+  "high"
+ ],
+ "T1112": [
+  "Defense Evasion",
+  "Modify Registry",
+  "low"
+ ],
+ "T1113": [
+  "Collection",
+  "Screen Capture",
+  "medium"
+ ],
+ "T1114": [
+  "Collection",
+  "Email Collection",
+  "medium"
+ ],
+ "T1114.001": [
+  "Collection",
+  "Email Collection: Local Email Collection",
+  "medium"
+ ],
+ "T1114.002": [
+  "Collection",
+  "Email Collection: Remote Email Collection",
+  "medium"
+ ],
+ "T1114.003": [
+  "Collection",
+  "Email Collection: Email Forwarding Rule",
+  "medium"
+ ],
+ "T1115": [
+  "Collection",
+  "Clipboard Data",
+  "medium"
+ ],
+ "T1119": [
+  "Collection",
+  "Automated Collection",
+  "medium"
+ ],
+ "T1120": [
+  "Discovery",
+  "Peripheral Device Discovery",
+  "low"
+ ],
+ "T1121": [
+  "Defense Evasion",
+  "Disk Simulation",
+  "low"
+ ],
+ "T1123": [
+  "Collection",
+  "Audio Capture",
+  "medium"
+ ],
+ "T1124": [
+  "Discovery",
+  "System Time Discovery",
+  "low"
+ ],
+ "T1125": [
+  "Collection",
+  "Video Capture",
+  "medium"
+ ],
+ "T1127": [
+  "Defense Evasion",
+  "Trusted Developer Utilities Proxy Execution",
+  "medium"
+ ],
+ "T1127.001": [
+  "Defense Evasion",
+  "Trusted Developer Utilities Proxy Execution: MSBuild",
+  "medium"
+ ],
+ "T1129": [
+  "Execution",
+  "Shared Module Execution",
+  "high"
+ ],
+ "T1132": [
+  "Command and Control",
+  "Data Encoding",
+  "medium"
+ ],
+ "T1132.001": [
+  "Command and Control",
+  "Data Encoding: Standard Encoding",
+  "medium"
+ ],
+ "T1132.002": [
+  "Command and Control",
+  "Data Encoding: Non-Standard Encoding",
+  "medium"
+ ],
+ "T1133": [
+  "Initial Access",
+  "External Remote Services",
+  "high"
+ ],
+ "T1134": [
+  "Privilege Escalation",
+  "Access Token Manipulation",
+  "high"
+ ],
+ "T1134.001": [
+  "Privilege Escalation",
+  "Access Token Manipulation: Token Impersonation/Theft",
+  "high"
+ ],
+ "T1134.002": [
+  "Privilege Escalation",
+  "Access Token Manipulation: Create Process with Token",
+  "high"
+ ],
+ "T1134.003": [
+  "Privilege Escalation",
+  "Access Token Manipulation: Make and Impersonate Token",
+  "high"
+ ],
+ "T1134.004": [
+  "Privilege Escalation",
+  "Access Token Manipulation: Parent PID Spoofing",
+  "high"
+ ],
+ "T1134.005": [
+  "Privilege Escalation",
+  "Access Token Manipulation: SID-History Injection",
+  "critical"
+ ],
+ "T1135": [
+  "Discovery",
+  "Network Share Discovery",
+  "low"
+ ],
+ "T1136": [
+  "Persistence",
+  "Create Account",
+  "high"
+ ],
+ "T1136.001": [
+  "Persistence",
+  "Create Account: Local Account",
+  "high"
+ ],
+ "T1136.002": [
+  "Persistence",
+  "Create Account: Domain Account",
+  "high"
+ ],
+ "T1136.003": [
+  "Persistence",
+  "Create Account: Cloud Account",
+  "high"
+ ],
+ "T1137": [
+  "Persistence",
+  "Office Application Startup",
+  "medium"
+ ],
+ "T1137.001": [
+  "Persistence",
+  "Office Application Startup: Office Template Macros",
+  "medium"
+ ],
+ "T1137.002": [
+  "Persistence",
+  "Office Application Startup: Office Test",
+  "medium"
+ ],
+ "T1137.003": [
+  "Persistence",
+  "Office Application Startup: Outlook Forms",
+  "medium"
+ ],
+ "T1137.004": [
+  "Persistence",
+  "Office Application Startup: Outlook Home Page",
+  "medium"
+ ],
+ "T1137.005": [
+  "Persistence",
+  "Office Application Startup: Outlook Rules",
+  "medium"
+ ],
+ "T1137.006": [
+  "Persistence",
+  "Office Application Startup: Add-ins",
+  "medium"
+ ],
+ "T1140": [
+  "Defense Evasion",
+  "Deobfuscate/Decode Files or Information",
+  "medium"
+ ],
+ "T1176": [
+  "Persistence",
+  "Browser Extensions",
+  "medium"
+ ],
+ "T1185": [
+  "Credential Access",
+  "Browser Session Hijacking",
+  "medium"
+ ],
+ "T1187": [
+  "Credential Access",
+  "Forced Authentication",
+  "high"
+ ],
+ "T1189": [
+  "Initial Access",
+  "Drive-by Compromise",
+  "high"
+ ],
+ "T1190": [
+  "Initial Access",
+  "Exploit Public-Facing Application",
+  "critical"
+ ],
+ "T1195": [
+  "Initial Access",
+  "Supply Chain Compromise",
+  "high"
+ ],
+ "T1195.001": [
+  "Initial Access",
+  "Supply Chain Compromise: Compromise Software Dependencies and Development Tools",
+  "high"
+ ],
+ "T1195.002": [
+  "Initial Access",
+  "Supply Chain Compromise: Compromise Software Supply Chain",
+  "high"
+ ],
+ "T1195.003": [
+  "Initial Access",
+  "Supply Chain Compromise: Compromise Hardware Supply Chain",
+  "high"
+ ],
+ "T1197": [
+  "Persistence",
+  "BITS Jobs",
+  "medium"
+ ],
+ "T1198": [
+  "Defense Evasion",
+  "SIP and Trust Provider Hijacking",
+  "high"
+ ],
+ "T1199": [
+  "Initial Access",
+  "Trusted Relationship",
+  "medium"
+ ],
+ "T1200": [
+  "Initial Access",
+  "Hardware Additions",
+  "low"
+ ],
+ "T1201": [
+  "Discovery",
+  "Password Policy Discovery",
+  "low"
+ ],
+ "T1202": [
+  "Defense Evasion",
+  "Indirect Command Execution",
+  "medium"
+ ],
+ "T1203": [
+  "Execution",
+  "Exploitation for Client Execution",
+  "critical"
+ ],
+ "T1204": [
+  "Execution",
+  "User Execution",
+  "medium"
+ ],
+ "T1204.001": [
+  "Execution",
+  "User Execution: Malicious Link",
+  "medium"
+ ],
+ "T1204.002": [
+  "Execution",
+  "User Execution: Malicious File",
+  "medium"
+ ],
+ "T1204.003": [
+  "Execution",
+  "User Execution: Malicious Image",
+  "low"
+ ],
+ "T1205": [
+  "Command and Control",
+  "Traffic Signaling",
+  "medium"
+ ],
+ "T1205.001": [
+  "Command and Control",
+  "Traffic Signaling: Port Knocking",
+  "medium"
+ ],
+ "T1207": [
+  "Defense Evasion",
+  "Rogue Domain Controller",
+  "critical"
+ ],
+ "T1210": [
+  "Lateral Movement",
+  "Exploitation of Remote Services",
+  "critical"
+ ],
+ "T1211": [
+  "Defense Evasion",
+  "Exploitation for Defense Evasion",
+  "critical"
+ ],
+ "T1212": [
+  "Credential Access",
+  "Exploitation for Credential Access",
+  "critical"
+ ],
+ "T1213": [
+  "Collection",
+  "Data from Information Repositories",
+  "medium"
+ ],
+ "T1213.001": [
+  "Collection",
+  "Data from Information Repositories: Confluence",
+  "medium"
+ ],
+ "T1213.002": [
+  "Collection",
+  "Data from Information Repositories: Sharepoint",
+  "medium"
+ ],
+ "T1213.003": [
+  "Collection",
+  "Data from Information Repositories: Code Repositories",
+  "medium"
+ ],
+ "T1216": [
+  "Defense Evasion",
+  "System Binary Proxy Execution",
+  "medium"
+ ],
+ "T1216.001": [
+  "Defense Evasion",
+  "System Script Proxy Execution: Publisher Trust Control",
+  "medium"
+ ],
+ "T1217": [
+  "Discovery",
+  "Browser Information Discovery",
+  "low"
+ ],
+ "T1218": [
+  "Defense Evasion",
+  "System Binary Proxy Execution",
+  "medium"
+ ],
+ "T1218.001": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Compiled HTML File",
+  "medium"
+ ],
+ "T1218.002": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Control Panel",
+  "medium"
+ ],
+ "T1218.003": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: CMSTP",
+  "medium"
+ ],
+ "T1218.004": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: InstallUtil",
+  "medium"
+ ],
+ "T1218.005": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Mshta",
+  "medium"
+ ],
+ "T1218.007": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Msiexec",
+  "medium"
+ ],
+ "T1218.008": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Odbcconf",
+  "medium"
+ ],
+ "T1218.009": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Regsvcs/Regasm",
+  "medium"
+ ],
+ "T1218.010": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Regsvr32",
+  "medium"
+ ],
+ "T1218.011": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Rundll32",
+  "medium"
+ ],
+ "T1218.012": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Verclsid",
+  "low"
+ ],
+ "T1218.013": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Mavinject",
+  "medium"
+ ],
+ "T1218.014": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: MMC",
+  "medium"
+ ],
+ "T1218.015": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: PresentationHost",
+  "medium"
+ ],
+ "T1218.016": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: SyncAppvPublishingServer",
+  "medium"
+ ],
+ "T1218.017": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Msdt",
+  "medium"
+ ],
+ "T1218.018": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: XWizard",
+  "medium"
+ ],
+ "T1218.019": [
+  "Defense Evasion",
+  "System Binary Proxy Execution: Msedge",
+  "medium"
+ ],
+ "T1219": [
+  "Persistence",
+  "Remote Access Software",
+  "medium"
+ ],
+ "T1220": [
+  "Defense Evasion",
+  "XSL Script Processing",
+  "medium"
+ ],
+ "T1221": [
+  "Defense Evasion",
+  "Template Injection",
+  "medium"
+ ],
+ "T1222": [
+  "Defense Evasion",
+  "File and Directory Permissions Modification",
+  "low"
+ ],
+ "T1222.001": [
+  "Defense Evasion",
+  "File and Directory Permissions Modification: Windows File and Directory Permissions Modification",
+  "low"
+ ],
+ "T1222.002": [
+  "Defense Evasion",
+  "File and Directory Permissions Modification: Linux and Mac File and Directory Permissions Modification",
+  "low"
+ ],
+ "T1480": [
+  "Defense Evasion",
+  "Execution Guardrails",
+  "low"
+ ],
+ "T1480.001": [
+  "Defense Evasion",
+  "Execution Guardrails: Mutual Exclusion",
+  "medium"
+ ],
+ "T1482": [
+  "Discovery",
+  "Domain Trust Discovery",
+  "low"
+ ],
+ "T1484": [
+  "Privilege Escalation",
+  "Domain Policy Modification",
+  "high"
+ ],
+ "T1484.001": [
+  "Privilege Escalation",
+  "Domain Policy Modification: Group Policy Modification",
+  "high"
+ ],
+ "T1484.002": [
+  "Privilege Escalation",
+  "Domain Policy Modification: Domain Trust Modification",
+  "high"
+ ],
+ "T1485": [
+  "Impact",
+  "Data Destruction",
+  "critical"
+ ],
+ "T1486": [
+  "Impact",
+  "Data Encrypted for Impact",
+  "critical"
+ ],
+ "T1489": [
+  "Impact",
+  "Service Stop",
+  "high"
+ ],
+ "T1490": [
+  "Impact",
+  "Inhibit System Recovery",
+  "critical"
+ ],
+ "T1491": [
+  "Impact",
+  "Defacement",
+  "medium"
+ ],
+ "T1491.001": [
+  "Impact",
+  "Defacement: Internal Defacement",
+  "medium"
+ ],
+ "T1491.002": [
+  "Impact",
+  "Defacement: External Defacement",
+  "medium"
+ ],
+ "T1492.001": [
+  "Defense Evasion",
+  "Stored Data Manipulation",
+  "high"
+ ],
+ "T1492.002": [
+  "Defense Evasion",
+  "Transmitted Data Manipulation",
+  "high"
+ ],
+ "T1495": [
+  "Impact",
+  "Firmware Corruption",
+  "critical"
+ ],
+ "T1496": [
+  "Impact",
+  "Resource Hijacking",
+  "high"
+ ],
+ "T1496.001": [
+  "Impact",
+  "Resource Hijacking: Compute Hijacking",
+  "high"
+ ],
+ "T1497": [
+  "Defense Evasion",
+  "Virtualization/Sandbox Evasion",
+  "medium"
+ ],
+ "T1497.001": [
+  "Defense Evasion",
+  "Virtualization/Sandbox Evasion: System Checks",
+  "medium"
+ ],
+ "T1497.002": [
+  "Defense Evasion",
+  "Virtualization/Sandbox Evasion: User Activity Based Checks",
+  "medium"
+ ],
+ "T1497.003": [
+  "Defense Evasion",
+  "Virtualization/Sandbox Evasion: Time Based Evasion",
+  "medium"
+ ],
+ "T1498": [
+  "Impact",
+  "Network Denial of Service",
+  "high"
+ ],
+ "T1498.001": [
+  "Impact",
+  "Network Denial of Service: Direct Network Flood",
+  "high"
+ ],
+ "T1498.002": [
+  "Impact",
+  "Network Denial of Service: Reflection Amplification",
+  "high"
+ ],
+ "T1499": [
+  "Impact",
+  "Endpoint Denial of Service",
+  "high"
+ ],
+ "T1499.001": [
+  "Impact",
+  "Endpoint Denial of Service: OS Exhaustion Flood",
+  "high"
+ ],
+ "T1499.002": [
+  "Impact",
+  "Endpoint Denial of Service: Service Stop",
+  "high"
+ ],
+ "T1499.003": [
+  "Impact",
+  "Endpoint Denial of Service: Application Exhaustion Flood",
+  "high"
+ ],
+ "T1499.004": [
+  "Impact",
+  "Endpoint Denial of Service: Application or System Exploitation",
+  "high"
+ ],
+ "T1505": [
+  "Persistence",
+  "Server Software Component",
+  "high"
+ ],
+ "T1505.001": [
+  "Persistence",
+  "Server Software Component: SQL Stored Procedures",
+  "high"
+ ],
+ "T1505.002": [
+  "Persistence",
+  "Server Software Component: Transport Agent",
+  "high"
+ ],
+ "T1505.003": [
+  "Persistence",
+  "Server Software Component: Web Shell",
+  "critical"
+ ],
+ "T1505.004": [
+  "Persistence",
+  "Server Software Component: IIS Modules",
+  "high"
+ ],
+ "T1505.005": [
+  "Persistence",
+  "Server Software Component: Terminal Services Profile",
+  "high"
+ ],
+ "T1518": [
+  "Discovery",
+  "Software Discovery",
+  "low"
+ ],
+ "T1518.001": [
+  "Discovery",
+  "Software Discovery: Security Software Discovery",
+  "low"
+ ],
+ "T1525": [
+  "Defense Evasion",
+  "Implanted Container Image",
+  "high"
+ ],
+ "T1526": [
+  "Discovery",
+  "Cloud Service Discovery",
+  "low"
+ ],
+ "T1528": [
+  "Credential Access",
+  "Steal Application Access Token",
+  "high"
+ ],
+ "T1529": [
+  "Impact",
+  "System Shutdown/Reboot",
+  "high"
+ ],
+ "T1530": [
+  "Collection",
+  "Data from Cloud Storage",
+  "medium"
+ ],
+ "T1531": [
+  "Impact",
+  "Account Access Removal",
+  "high"
+ ],
+ "T1533": [
+  "Collection",
+  "Data from Local System",
+  "medium"
+ ],
+ "T1534": [
+  "Lateral Movement",
+  "Internal Spearphishing",
+  "medium"
+ ],
+ "T1538": [
+  "Discovery",
+  "Cloud Service Dashboard",
+  "low"
+ ],
+ "T1539": [
+  "Credential Access",
+  "Steal Web Session Cookie",
+  "high"
+ ],
+ "T1542": [
+  "Persistence",
+  "Pre-OS Boot",
+  "high"
+ ],
+ "T1542.001": [
+  "Persistence",
+  "Pre-OS Boot: System Firmware",
+  "high"
+ ],
+ "T1542.002": [
+  "Persistence",
+  "Pre-OS Boot: Component Firmware",
+  "high"
+ ],
+ "T1542.003": [
+  "Persistence",
+  "Pre-OS Boot: Bootkit",
+  "critical"
+ ],
+ "T1542.004": [
+  "Persistence",
+  "Pre-OS Boot: ROM Monitor Microcode",
+  "high"
+ ],
+ "T1542.005": [
+  "Persistence",
+  "Pre-OS Boot: TFTP System Image",
+  "medium"
+ ],
+ "T1543": [
+  "Persistence",
+  "Create or Modify System Process",
+  "high"
+ ],
+ "T1543.001": [
+  "Persistence",
+  "Create or Modify System Process: Launch Agent",
+  "low"
+ ],
+ "T1543.002": [
+  "Persistence",
+  "Create or Modify System Process: Systemd Service",
+  "high"
+ ],
+ "T1543.003": [
+  "Persistence",
+  "Create or Modify System Process: Windows Service",
+  "high"
+ ],
+ "T1543.004": [
+  "Persistence",
+  "Create or Modify System Process: Launch Daemon",
+  "low"
+ ],
+ "T1546": [
+  "Persistence",
+  "Event Triggered Execution",
+  "high"
+ ],
+ "T1546.001": [
+  "Persistence",
+  "Event Triggered Execution: Change Default File Association",
+  "medium"
+ ],
+ "T1546.002": [
+  "Persistence",
+  "Event Triggered Execution: Screensaver",
+  "medium"
+ ],
+ "T1546.003": [
+  "Persistence",
+  "Event Triggered Execution: Windows Management Instrumentation Event Subscription",
+  "high"
+ ],
+ "T1546.004": [
+  "Persistence",
+  "Event Triggered Execution: Unix Shell Configuration Modification",
+  "medium"
+ ],
+ "T1546.005": [
+  "Persistence",
+  "Event Triggered Execution: Startup Executable",
+  "low"
+ ],
+ "T1546.006": [
+  "Persistence",
+  "Event Triggered Execution: LC_LOAD_DYLIB Addition",
+  "medium"
+ ],
+ "T1546.007": [
+  "Persistence",
+  "Event Triggered Execution: Netsh Helper DLL",
+  "medium"
+ ],
+ "T1546.008": [
+  "Persistence",
+  "Event Triggered Execution: Accessibility Features",
+  "high"
+ ],
+ "T1546.010": [
+  "Persistence",
+  "Event Triggered Execution: AppInit DLLs",
+  "high"
+ ],
+ "T1546.011": [
+  "Persistence",
+  "Event Triggered Execution: Application Shimming",
+  "high"
+ ],
+ "T1546.012": [
+  "Persistence",
+  "Event Triggered Execution: Image File Execution Options Injection",
+  "high"
+ ],
+ "T1546.013": [
+  "Persistence",
+  "Event Triggered Execution: PowerShell Profile",
+  "medium"
+ ],
+ "T1546.014": [
+  "Persistence",
+  "Event Triggered Execution: Emond",
+  "low"
+ ],
+ "T1546.015": [
+  "Persistence",
+  "Event Triggered Execution: Component Object Model Hijacking",
+  "high"
+ ],
+ "T1547": [
+  "Persistence",
+  "Boot or Logon Autostart Execution",
+  "high"
+ ],
+ "T1547.001": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder",
+  "high"
+ ],
+ "T1547.002": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Authentication Package",
+  "high"
+ ],
+ "T1547.003": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Time Providers",
+  "medium"
+ ],
+ "T1547.004": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Winlogon Helper DLL",
+  "high"
+ ],
+ "T1547.005": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Security Support Provider",
+  "high"
+ ],
+ "T1547.006": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Kernel Modules and Extensions",
+  "high"
+ ],
+ "T1547.007": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Re-opened Applications",
+  "low"
+ ],
+ "T1547.008": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: LSASS Driver",
+  "high"
+ ],
+ "T1547.009": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Shortcut Modification",
+  "medium"
+ ],
+ "T1547.010": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Port Monitors",
+  "high"
+ ],
+ "T1547.012": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Print Processors",
+  "high"
+ ],
+ "T1547.013": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Print Filters",
+  "medium"
+ ],
+ "T1547.014": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Active Setup Installed Components",
+  "medium"
+ ],
+ "T1547.015": [
+  "Persistence",
+  "Boot or Logon Autostart Execution: Login Items",
+  "low"
+ ],
+ "T1548": [
+  "Privilege Escalation",
+  "Abuse Elevation Control Mechanism",
+  "high"
+ ],
+ "T1548.001": [
+  "Privilege Escalation",
+  "Abuse Elevation Control Mechanism: Setuid and Setgid",
+  "high"
+ ],
+ "T1548.002": [
+  "Privilege Escalation",
+  "Abuse Elevation Control Mechanism: Bypass User Account Control",
+  "high"
+ ],
+ "T1548.003": [
+  "Privilege Escalation",
+  "Abuse Elevation Control Mechanism: Sudo and Sudo Caching",
+  "high"
+ ],
+ "T1548.004": [
+  "Privilege Escalation",
+  "Abuse Elevation Control Mechanism: Elevated Execution with Prompt",
+  "medium"
+ ],
+ "T1548.005": [
+  "Privilege Escalation",
+  "Abuse Elevation Control Mechanism: Temporary Elevated Cloud Access",
+  "medium"
+ ],
+ "T1550": [
+  "Defense Evasion",
+  "Use Alternate Authentication Material",
+  "high"
+ ],
+ "T1550.002": [
+  "Defense Evasion",
+  "Use Alternate Authentication Material: Pass the Hash",
+  "high"
+ ],
+ "T1550.003": [
+  "Defense Evasion",
+  "Use Alternate Authentication Material: Pass the Ticket",
+  "high"
+ ],
+ "T1552": [
+  "Credential Access",
+  "Unsecured Credentials",
+  "high"
+ ],
+ "T1552.001": [
+  "Credential Access",
+  "Unsecured Credentials: Credentials In Files",
+  "high"
+ ],
+ "T1552.002": [
+  "Credential Access",
+  "Unsecured Credentials: Credentials in Registry",
+  "high"
+ ],
+ "T1552.003": [
+  "Credential Access",
+  "Unsecured Credentials: Bash History",
+  "high"
+ ],
+ "T1552.004": [
+  "Credential Access",
+  "Unsecured Credentials: Private Keys",
+  "high"
+ ],
+ "T1552.005": [
+  "Credential Access",
+  "Unsecured Credentials: Cloud Instance Metadata API",
+  "high"
+ ],
+ "T1552.006": [
+  "Credential Access",
+  "Unsecured Credentials: Group Policy Preferences",
+  "high"
+ ],
+ "T1552.007": [
+  "Credential Access",
+  "Unsecured Credentials: Container Image",
+  "high"
+ ],
+ "T1552.008": [
+  "Credential Access",
+  "Unsecured Credentials: Message Stores",
+  "medium"
+ ],
+ "T1553": [
+  "Defense Evasion",
+  "Subvert Trust Controls",
+  "high"
+ ],
+ "T1553.001": [
+  "Defense Evasion",
+  "Subvert Trust Controls: Gatekeeper Bypass",
+  "high"
+ ],
+ "T1553.002": [
+  "Defense Evasion",
+  "Subvert Trust Controls: Code Signing",
+  "high"
+ ],
+ "T1553.003": [
+  "Defense Evasion",
+  "Subvert Trust Controls: Install Root Certificate",
+  "medium"
+ ],
+ "T1553.004": [
+  "Defense Evasion",
+  "Subvert Trust Controls: Install Root Certificate",
+  "high"
+ ],
+ "T1553.005": [
+  "Defense Evasion",
+  "Subvert Trust Controls: Mark-of-the-Web Bypass",
+  "high"
+ ],
+ "T1553.006": [
+  "Defense Evasion",
+  "Subvert Trust Controls: Code Signing Policy Modification",
+  "high"
+ ],
+ "T1554": [
+  "Persistence",
+  "Compile After Delivery",
+  "medium"
+ ],
+ "T1555": [
+  "Credential Access",
+  "Credentials from Password Stores",
+  "high"
+ ],
+ "T1555.001": [
+  "Credential Access",
+  "Credentials from Password Stores: Keychain",
+  "high"
+ ],
+ "T1555.002": [
+  "Credential Access",
+  "Credentials from Password Stores: Securityd Memory Access",
+  "high"
+ ],
+ "T1555.003": [
+  "Credential Access",
+  "Credentials from Password Stores: Credentials from Web Browsers",
+  "high"
+ ],
+ "T1555.004": [
+  "Credential Access",
+  "Credentials from Password Stores: Windows Credential Manager",
+  "high"
+ ],
+ "T1555.005": [
+  "Credential Access",
+  "Credentials from Password Stores: Password Managers",
+  "medium"
+ ],
+ "T1555.006": [
+  "Credential Access",
+  "Credentials from Password Stores: Cloud Secrets Management Stores",
+  "high"
+ ],
+ "T1556": [
+  "Persistence",
+  "Modify Authentication Process",
+  "high"
+ ],
+ "T1556.001": [
+  "Persistence",
+  "Modify Authentication Process: Domain Controller Authentication",
+  "critical"
+ ],
+ "T1556.002": [
+  "Persistence",
+  "Modify Authentication Process: Password Filter DLL",
+  "critical"
+ ],
+ "T1556.003": [
+  "Persistence",
+  "Modify Authentication Process: Pluggable Authentication Modules",
+  "high"
+ ],
+ "T1556.004": [
+  "Persistence",
+  "Modify Authentication Process: Network Device Authentication",
+  "high"
+ ],
+ "T1556.005": [
+  "Persistence",
+  "Modify Authentication Process: Reversible Encryption",
+  "critical"
+ ],
+ "T1556.006": [
+  "Persistence",
+  "Modify Authentication Process: Multi-Factor Authentication",
+  "high"
+ ],
+ "T1556.007": [
+  "Persistence",
+  "Modify Authentication Process: Hybrid Identity",
+  "high"
+ ],
+ "T1556.008": [
+  "Persistence",
+  "Modify Authentication Process: Network Provider Authentication DLL",
+  "high"
+ ],
+ "T1557": [
+  "Credential Access",
+  "Adversary-in-the-Middle",
+  "high"
+ ],
+ "T1557.001": [
+  "Credential Access",
+  "Adversary-in-the-Middle: LLMNR/NBT-NS Poisoning and SMB Relay",
+  "high"
+ ],
+ "T1557.002": [
+  "Credential Access",
+  "Adversary-in-the-Middle: ARP Cache Poisoning",
+  "high"
+ ],
+ "T1557.003": [
+  "Credential Access",
+  "Adversary-in-the-Middle: DHCP Spoofing",
+  "high"
+ ],
+ "T1558": [
+  "Credential Access",
+  "Steal or Forge Kerberos Tickets",
+  "critical"
+ ],
+ "T1558.001": [
+  "Credential Access",
+  "Steal or Forge Kerberos Tickets: Golden Ticket",
+  "critical"
+ ],
+ "T1558.002": [
+  "Credential Access",
+  "Steal or Forge Kerberos Tickets: Silver Ticket",
+  "critical"
+ ],
+ "T1558.003": [
+  "Credential Access",
+  "Steal or Forge Kerberos Tickets: Kerberoasting",
+  "critical"
+ ],
+ "T1558.004": [
+  "Credential Access",
+  "Steal or Forge Kerberos Tickets: AS-REP Roasting",
+  "critical"
+ ],
+ "T1559": [
+  "Execution",
+  "Inter-Process Communication",
+  "medium"
+ ],
+ "T1559.001": [
+  "Execution",
+  "Inter-Process Communication: Component Object Model",
+  "medium"
+ ],
+ "T1559.002": [
+  "Execution",
+  "Inter-Process Communication: Dynamic Data Exchange",
+  "medium"
+ ],
+ "T1559.003": [
+  "Execution",
+  "Inter-Process Communication: XPC Services",
+  "medium"
+ ],
+ "T1560": [
+  "Collection",
+  "Archive Collected Data",
+  "medium"
+ ],
+ "T1560.001": [
+  "Collection",
+  "Archive Collected Data: Archive via Utility",
+  "medium"
+ ],
+ "T1560.002": [
+  "Collection",
+  "Archive Collected Data: Archive via Library",
+  "medium"
+ ],
+ "T1560.003": [
+  "Collection",
+  "Archive Collected Data: Archive via Method",
+  "low"
+ ],
+ "T1561": [
+  "Impact",
+  "Disk Wipe",
+  "critical"
+ ],
+ "T1561.001": [
+  "Impact",
+  "Disk Wipe: Disk Content Wipe",
+  "critical"
+ ],
+ "T1561.002": [
+  "Impact",
+  "Disk Wipe: Disk Structure Wipe",
+  "critical"
+ ],
+ "T1562": [
+  "Defense Evasion",
+  "Impair Defenses",
+  "high"
+ ],
+ "T1562.001": [
+  "Defense Evasion",
+  "Impair Defenses: Disable or Modify Tools",
+  "high"
+ ],
+ "T1562.002": [
+  "Defense Evasion",
+  "Impair Defenses: Disable Windows Event Logging",
+  "high"
+ ],
+ "T1562.003": [
+  "Defense Evasion",
+  "Impair Defenses: Impair Command History Logging",
+  "medium"
+ ],
+ "T1562.004": [
+  "Defense Evasion",
+  "Impair Defenses: Disable or Modify System Firewall",
+  "high"
+ ],
+ "T1562.006": [
+  "Defense Evasion",
+  "Impair Defenses: Indicator Blocking",
+  "medium"
+ ],
+ "T1562.007": [
+  "Defense Evasion",
+  "Impair Defenses: Disable or Modify Cloud Firewall",
+  "medium"
+ ],
+ "T1562.008": [
+  "Defense Evasion",
+  "Impair Defenses: Disable Cloud Logs",
+  "medium"
+ ],
+ "T1562.009": [
+  "Defense Evasion",
+  "Impair Defenses: Safe Boot Mode",
+  "medium"
+ ],
+ "T1562.010": [
+  "Defense Evasion",
+  "Impair Defenses: Downgrade Attack",
+  "high"
+ ],
+ "T1562.011": [
+  "Defense Evasion",
+  "Impair Defenses: Spoof Security Alerting",
+  "medium"
+ ],
+ "T1562.012": [
+  "Defense Evasion",
+  "Impair Defenses: Disable or Modify Linux Audit System",
+  "medium"
+ ],
+ "T1563": [
+  "Lateral Movement",
+  "Remote Service Session Hijacking",
+  "high"
+ ],
+ "T1563.001": [
+  "Lateral Movement",
+  "Remote Service Session Hijacking: SSH Hijacking",
+  "high"
+ ],
+ "T1563.002": [
+  "Lateral Movement",
+  "Remote Service Session Hijacking: RDP Hijacking",
+  "high"
+ ],
+ "T1564": [
+  "Defense Evasion",
+  "Hide Artifacts",
+  "medium"
+ ],
+ "T1564.001": [
+  "Defense Evasion",
+  "Hide Artifacts: Hidden Files and Directories",
+  "low"
+ ],
+ "T1564.002": [
+  "Defense Evasion",
+  "Hide Artifacts: Hidden Users",
+  "medium"
+ ],
+ "T1564.003": [
+  "Defense Evasion",
+  "Hide Artifacts: Hidden Window",
+  "low"
+ ],
+ "T1564.004": [
+  "Defense Evasion",
+  "Hide Artifacts: NTFS File Attributes",
+  "low"
+ ],
+ "T1564.005": [
+  "Defense Evasion",
+  "Hide Artifacts: Hidden File System",
+  "medium"
+ ],
+ "T1564.006": [
+  "Defense Evasion",
+  "Hide Artifacts: Run Virtual Instance",
+  "medium"
+ ],
+ "T1564.007": [
+  "Defense Evasion",
+  "Hide Artifacts: Process Argument Spoofing",
+  "medium"
+ ],
+ "T1564.008": [
+  "Defense Evasion",
+  "Hide Artifacts: Email Hiding Rules",
+  "medium"
+ ],
+ "T1564.009": [
+  "Defense Evasion",
+  "Hide Artifacts: Resource Forking",
+  "medium"
+ ],
+ "T1564.010": [
+  "Defense Evasion",
+  "Hide Artifacts: Process Argument Spoofing",
+  "high"
+ ],
+ "T1564.011": [
+  "Defense Evasion",
+  "Hide Artifacts: Ignore Process Interrupts",
+  "high"
+ ],
+ "T1565": [
+  "Impact",
+  "Data Manipulation",
+  "high"
+ ],
+ "T1565.001": [
+  "Impact",
+  "Data Manipulation: Stored Data Manipulation",
+  "high"
+ ],
+ "T1565.002": [
+  "Impact",
+  "Data Manipulation: Transmitted Data Manipulation",
+  "high"
+ ],
+ "T1565.003": [
+  "Impact",
+  "Data Manipulation: Runtime Data Manipulation",
+  "high"
+ ],
+ "T1566": [
+  "Initial Access",
+  "Phishing",
+  "high"
+ ],
+ "T1566.001": [
+  "Initial Access",
+  "Phishing: Spearphishing Attachment",
+  "high"
+ ],
+ "T1566.002": [
+  "Initial Access",
+  "Phishing: Spearphishing Link",
+  "medium"
+ ],
+ "T1566.003": [
+  "Initial Access",
+  "Phishing: Spearphishing via Service",
+  "medium"
+ ],
+ "T1567": [
+  "Exfiltration",
+  "Exfiltration Over Web Service",
+  "high"
+ ],
+ "T1567.001": [
+  "Exfiltration",
+  "Exfiltration Over Web Service: Exfiltration to Code Repository",
+  "high"
+ ],
+ "T1567.002": [
+  "Exfiltration",
+  "Exfiltration Over Web Service: Exfiltration to Cloud Storage",
+  "high"
+ ],
+ "T1567.003": [
+  "Exfiltration",
+  "Exfiltration Over Web Service: Exfiltration to Text Storage Sites",
+  "medium"
+ ],
+ "T1567.004": [
+  "Exfiltration",
+  "Exfiltration Over Web Service: Exfiltration Over Webhook",
+  "medium"
+ ],
+ "T1568": [
+  "Command and Control",
+  "Dynamic Resolution",
+  "medium"
+ ],
+ "T1568.001": [
+  "Command and Control",
+  "Dynamic Resolution: Fast DNS Flux",
+  "medium"
+ ],
+ "T1568.002": [
+  "Command and Control",
+  "Dynamic Resolution: Domain Generation Algorithms",
+  "medium"
+ ],
+ "T1568.003": [
+  "Command and Control",
+  "Dynamic Resolution: DNS Calculation",
+  "medium"
+ ],
+ "T1569": [
+  "Execution",
+  "System Services",
+  "high"
+ ],
+ "T1569.001": [
+  "Execution",
+  "System Services: Launchctl",
+  "low"
+ ],
+ "T1569.002": [
+  "Execution",
+  "System Services: Service Execution",
+  "high"
+ ],
+ "T1570": [
+  "Lateral Movement",
+  "Lateral Tool Transfer",
+  "medium"
+ ],
+ "T1571": [
+  "Command and Control",
+  "Non-Standard Port",
+  "medium"
+ ],
+ "T1572": [
+  "Command and Control",
+  "Protocol Tunneling",
+  "medium"
+ ],
+ "T1573": [
+  "Command and Control",
+  "Encrypted Channel",
+  "medium"
+ ],
+ "T1573.001": [
+  "Command and Control",
+  "Encrypted Channel: Symmetric Cryptography",
+  "medium"
+ ],
+ "T1573.002": [
+  "Command and Control",
+  "Encrypted Channel: Asymmetric Cryptography",
+  "medium"
+ ],
+ "T1574": [
+  "Defense Evasion",
+  "Hijack Execution Flow",
+  "high"
+ ],
+ "T1574.001": [
+  "Defense Evasion",
+  "Hijack Execution Flow: DLL Search Order Hijacking",
+  "high"
+ ],
+ "T1574.002": [
+  "Defense Evasion",
+  "Hijack Execution Flow: DLL Side-Loading",
+  "high"
+ ],
+ "T1574.003": [
+  "Defense Evasion",
+  "Hijack Execution Flow: Dylib Hijacking",
+  "high"
+ ],
+ "T1574.005": [
+  "Defense Evasion",
+  "Hijack Execution Flow: Executable Installer File Permissions Weakness",
+  "high"
+ ],
+ "T1574.006": [
+  "Defense Evasion",
+  "Hijack Execution Flow: Dynamic Linker Hijacking",
+  "high"
+ ],
+ "T1574.007": [
+  "Defense Evasion",
+  "Hijack Execution Flow: Path Interception by PATH Environment Variable",
+  "high"
+ ],
+ "T1574.008": [
+  "Defense Evasion",
+  "Hijack Execution Flow: Path Interception by Search Order Hijacking",
+  "high"
+ ],
+ "T1574.009": [
+  "Defense Evasion",
+  "Hijack Execution Flow: Path Interception by Unquoted Path",
+  "high"
+ ],
+ "T1574.010": [
+  "Defense Evasion",
+  "Hijack Execution Flow: Services File Permissions Weakness",
+  "high"
+ ],
+ "T1574.012": [
+  "Defense Evasion",
+  "Hijack Execution Flow: COR_PROFILER",
+  "high"
+ ],
+ "T1574.013": [
+  "Defense Evasion",
+  "Hijack Execution Flow: KernelCallbackTable",
+  "high"
+ ],
+ "T1578": [
+  "Defense Evasion",
+  "Modify Cloud Compute Infrastructure",
+  "high"
+ ],
+ "T1578.001": [
+  "Defense Evasion",
+  "Modify Cloud Compute Infrastructure: Create Snapshot",
+  "medium"
+ ],
+ "T1578.002": [
+  "Defense Evasion",
+  "Modify Cloud Compute Infrastructure: Create Cloud Accounts",
+  "medium"
+ ],
+ "T1578.003": [
+  "Defense Evasion",
+  "Modify Cloud Compute Infrastructure: Delete Cloud Logs",
+  "medium"
+ ],
+ "T1578.004": [
+  "Defense Evasion",
+  "Modify Cloud Compute Infrastructure: Reboot or Modify Compute Instance",
+  "medium"
+ ],
+ "T1580": [
+  "Discovery",
+  "Cloud Infrastructure Discovery",
+  "medium"
+ ],
+ "T1583": [
+  "Reconnaissance",
+  "Acquire Infrastructure",
+  "low"
+ ],
+ "T1583.001": [
+  "Reconnaissance",
+  "Acquire Infrastructure: Domains",
+  "low"
+ ],
+ "T1583.002": [
+  "Reconnaissance",
+  "Acquire Infrastructure: DNS Server",
+  "low"
+ ],
+ "T1583.003": [
+  "Reconnaissance",
+  "Acquire Infrastructure: Virtual Private Server",
+  "low"
+ ],
+ "T1583.004": [
+  "Reconnaissance",
+  "Acquire Infrastructure: Server",
+  "low"
+ ],
+ "T1583.005": [
+  "Reconnaissance",
+  "Acquire Infrastructure: Botnet",
+  "low"
+ ],
+ "T1583.006": [
+  "Reconnaissance",
+  "Acquire Infrastructure: Web Services",
+  "low"
+ ],
+ "T1583.007": [
+  "Reconnaissance",
+  "Acquire Infrastructure: Serverless",
+  "low"
+ ],
+ "T1583.008": [
+  "Reconnaissance",
+  "Acquire Infrastructure: Network Devices",
+  "low"
+ ],
+ "T1584": [
+  "Reconnaissance",
+  "Compromise Infrastructure",
+  "low"
+ ],
+ "T1584.001": [
+  "Reconnaissance",
+  "Compromise Infrastructure: Botnet",
+  "low"
+ ],
+ "T1584.002": [
+  "Reconnaissance",
+  "Compromise Infrastructure: DNS Server",
+  "low"
+ ],
+ "T1584.003": [
+  "Reconnaissance",
+  "Compromise Infrastructure: Virtual Private Server",
+  "low"
+ ],
+ "T1584.004": [
+  "Reconnaissance",
+  "Compromise Infrastructure: Server",
+  "low"
+ ],
+ "T1584.005": [
+  "Reconnaissance",
+  "Compromise Infrastructure: Code Repository",
+  "low"
+ ],
+ "T1584.006": [
+  "Reconnaissance",
+  "Compromise Infrastructure: Third-party Accounts",
+  "low"
+ ],
+ "T1584.007": [
+  "Reconnaissance",
+  "Compromise Infrastructure: Botnet",
+  "medium"
+ ],
+ "T1585": [
+  "Reconnaissance",
+  "Establish Accounts",
+  "low"
+ ],
+ "T1585.001": [
+  "Reconnaissance",
+  "Establish Accounts: Social Media Accounts",
+  "low"
+ ],
+ "T1585.002": [
+  "Reconnaissance",
+  "Establish Accounts: Email Accounts",
+  "low"
+ ],
+ "T1585.003": [
+  "Reconnaissance",
+  "Establish Accounts: Cloud Accounts",
+  "low"
+ ],
+ "T1586": [
+  "Reconnaissance",
+  "Disable Accounts",
+  "low"
+ ],
+ "T1586.001": [
+  "Reconnaissance",
+  "Disable Accounts: Social Media Accounts",
+  "low"
+ ],
+ "T1586.002": [
+  "Reconnaissance",
+  "Disable Accounts: Email Accounts",
+  "low"
+ ],
+ "T1586.003": [
+  "Reconnaissance",
+  "Disable Accounts: Cloud Accounts",
+  "low"
+ ],
+ "T1587": [
+  "Reconnaissance",
+  "Develop Capabilities",
+  "low"
+ ],
+ "T1587.001": [
+  "Reconnaissance",
+  "Develop Capabilities: Malware",
+  "low"
+ ],
+ "T1587.002": [
+  "Reconnaissance",
+  "Develop Capabilities: Code Signing Certificates",
+  "low"
+ ],
+ "T1587.003": [
+  "Reconnaissance",
+  "Develop Capabilities: Digital Certificates",
+  "low"
+ ],
+ "T1587.004": [
+  "Reconnaissance",
+  "Develop Capabilities: Exploits",
+  "low"
+ ],
+ "T1588": [
+  "Reconnaissance",
+  "Obtain Capabilities",
+  "low"
+ ],
+ "T1588.001": [
+  "Reconnaissance",
+  "Obtain Capabilities: Malware",
+  "low"
+ ],
+ "T1588.002": [
+  "Reconnaissance",
+  "Obtain Capabilities: Tool",
+  "low"
+ ],
+ "T1588.003": [
+  "Reconnaissance",
+  "Obtain Capabilities: Code Signing Certificates",
+  "low"
+ ],
+ "T1588.004": [
+  "Reconnaissance",
+  "Obtain Capabilities: Digital Certificates",
+  "low"
+ ],
+ "T1588.005": [
+  "Reconnaissance",
+  "Obtain Capabilities: Exploits",
+  "low"
+ ],
+ "T1588.006": [
+  "Reconnaissance",
+  "Obtain Capabilities: Vulnerabilities",
+  "low"
+ ],
+ "T1589": [
+  "Reconnaissance",
+  "Gather Victim Identity Information",
+  "low"
+ ],
+ "T1589.001": [
+  "Reconnaissance",
+  "Gather Victim Identity Information: Credentials",
+  "low"
+ ],
+ "T1589.002": [
+  "Reconnaissance",
+  "Gather Victim Identity Information: Email Addresses",
+  "low"
+ ],
+ "T1589.003": [
+  "Reconnaissance",
+  "Gather Victim Identity Information: Employee Names",
+  "low"
+ ],
+ "T1590": [
+  "Reconnaissance",
+  "Gather Victim Network Information",
+  "low"
+ ],
+ "T1590.001": [
+  "Reconnaissance",
+  "Gather Victim Network Information: Domain Properties",
+  "low"
+ ],
+ "T1590.002": [
+  "Reconnaissance",
+  "Gather Victim Network Information: DNS",
+  "low"
+ ],
+ "T1590.003": [
+  "Reconnaissance",
+  "Gather Victim Network Information: Network Trust Dependencies",
+  "low"
+ ],
+ "T1590.004": [
+  "Reconnaissance",
+  "Gather Victim Network Information: Network Topology",
+  "low"
+ ],
+ "T1590.005": [
+  "Reconnaissance",
+  "Gather Victim Network Information: IP Addresses",
+  "low"
+ ],
+ "T1590.006": [
+  "Reconnaissance",
+  "Gather Victim Network Information: Network Security Appliances",
+  "low"
+ ],
+ "T1590.007": [
+  "Reconnaissance",
+  "Gather Victim Network Information: Network Devices",
+  "low"
+ ],
+ "T1591": [
+  "Reconnaissance",
+  "Gather Victim Org Information",
+  "low"
+ ],
+ "T1591.001": [
+  "Reconnaissance",
+  "Gather Victim Org Information: Determine Physical Locations",
+  "low"
+ ],
+ "T1591.002": [
+  "Reconnaissance",
+  "Gather Victim Org Information: Business Relationships",
+  "low"
+ ],
+ "T1591.003": [
+  "Reconnaissance",
+  "Gather Victim Org Information: Identify Business Tempo",
+  "low"
+ ],
+ "T1591.004": [
+  "Reconnaissance",
+  "Gather Victim Org Information: Identify Roles",
+  "low"
+ ],
+ "T1592": [
+  "Reconnaissance",
+  "Gather Victim Host Information",
+  "low"
+ ],
+ "T1592.001": [
+  "Reconnaissance",
+  "Gather Victim Host Information: Hardware",
+  "low"
+ ],
+ "T1592.002": [
+  "Reconnaissance",
+  "Gather Victim Host Information: Software",
+  "low"
+ ],
+ "T1592.003": [
+  "Reconnaissance",
+  "Gather Victim Host Information: Firmware",
+  "low"
+ ],
+ "T1592.004": [
+  "Reconnaissance",
+  "Gather Victim Host Information: Client Configurations",
+  "low"
+ ],
+ "T1593": [
+  "Reconnaissance",
+  "Search Open Websites/Domains",
+  "low"
+ ],
+ "T1593.001": [
+  "Reconnaissance",
+  "Search Open Websites/Domains: Social Media",
+  "low"
+ ],
+ "T1593.002": [
+  "Reconnaissance",
+  "Search Open Websites/Domains: Search Engines",
+  "low"
+ ],
+ "T1594": [
+  "Reconnaissance",
+  "Search Victim Websites",
+  "low"
+ ],
+ "T1595": [
+  "Reconnaissance",
+  "Active Scanning",
+  "low"
+ ],
+ "T1595.001": [
+  "Reconnaissance",
+  "Active Scanning: Scanning IP Blocks",
+  "low"
+ ],
+ "T1595.002": [
+  "Reconnaissance",
+  "Active Scanning: Vulnerability Scanning",
+  "low"
+ ],
+ "T1595.003": [
+  "Reconnaissance",
+  "Active Scanning: Wordlist Scanning",
+  "low"
+ ],
+ "T1596": [
+  "Reconnaissance",
+  "Search Open Technical Databases",
+  "low"
+ ],
+ "T1596.001": [
+  "Reconnaissance",
+  "Search Open Technical Databases: DNS/Passive DNS",
+  "low"
+ ],
+ "T1596.002": [
+  "Reconnaissance",
+  "Search Open Technical Databases: WHOIS",
+  "low"
+ ],
+ "T1596.003": [
+  "Reconnaissance",
+  "Search Open Technical Databases: Digital Certificates",
+  "low"
+ ],
+ "T1596.004": [
+  "Reconnaissance",
+  "Search Open Technical Databases: CDNs",
+  "low"
+ ],
+ "T1596.005": [
+  "Reconnaissance",
+  "Search Open Technical Databases: Scan Databases",
+  "low"
+ ],
+ "T1597": [
+  "Reconnaissance",
+  "Search Closed Sources",
+  "low"
+ ],
+ "T1597.001": [
+  "Reconnaissance",
+  "Search Closed Sources: Threat Intel Vendors",
+  "low"
+ ],
+ "T1597.002": [
+  "Reconnaissance",
+  "Search Closed Sources: Purchase Technical Data",
+  "low"
+ ],
+ "T1598": [
+  "Reconnaissance",
+  "Phishing for Information",
+  "low"
+ ],
+ "T1598.001": [
+  "Reconnaissance",
+  "Phishing for Information: Spearphishing Service",
+  "low"
+ ],
+ "T1598.002": [
+  "Reconnaissance",
+  "Phishing for Information: Spearphishing Attachment",
+  "low"
+ ],
+ "T1598.003": [
+  "Reconnaissance",
+  "Phishing for Information: Spearphishing Link",
+  "low"
+ ],
+ "T1599": [
+  "Defense Evasion",
+  "Network Boundary Bridging",
+  "medium"
+ ],
+ "T1599.001": [
+  "Defense Evasion",
+  "Network Boundary Bridging: Network Address Translation Traversal",
+  "medium"
+ ],
+ "T1600": [
+  "Defense Evasion",
+  "Weaken Encryption",
+  "high"
+ ],
+ "T1600.001": [
+  "Defense Evasion",
+  "Weaken Encryption: Reduce Key Space",
+  "high"
+ ],
+ "T1600.002": [
+  "Defense Evasion",
+  "Weaken Encryption: Disable Crypto Hardware",
+  "high"
+ ],
+ "T1601": [
+  "Defense Evasion",
+  "Modify System Image",
+  "high"
+ ],
+ "T1601.001": [
+  "Defense Evasion",
+  "Modify System Image: Patch System Image",
+  "high"
+ ],
+ "T1601.002": [
+  "Defense Evasion",
+  "Modify System Image: Downgrade System Image",
+  "high"
+ ],
+ "T1602": [
+  "Defense Evasion",
+  "Data from Configuration Repository",
+  "medium"
+ ],
+ "T1602.001": [
+  "Defense Evasion",
+  "Data from Configuration Repository: SNMP (MIB Dump)",
+  "medium"
+ ],
+ "T1602.002": [
+  "Defense Evasion",
+  "Data from Configuration Repository: Network Device Configuration Backup",
+  "medium"
+ ],
+ "T1606": [
+  "Credential Access",
+  "Forge Web Credentials",
+  "high"
+ ],
+ "T1606.001": [
+  "Credential Access",
+  "Forge Web Credentials: Web Cookies",
+  "high"
+ ],
+ "T1606.002": [
+  "Credential Access",
+  "Forge Web Credentials: SAML Tokens",
+  "high"
+ ],
+ "T1608": [
+  "Reconnaissance",
+  "Stage Capabilities",
+  "low"
+ ],
+ "T1608.001": [
+  "Reconnaissance",
+  "Stage Capabilities: Upload Malware",
+  "low"
+ ],
+ "T1608.002": [
+  "Reconnaissance",
+  "Stage Capabilities: Upload Website",
+  "low"
+ ],
+ "T1608.003": [
+  "Reconnaissance",
+  "Stage Capabilities: Install Digital Certificate",
+  "low"
+ ],
+ "T1608.004": [
+  "Reconnaissance",
+  "Stage Capabilities: Drive-by Target",
+  "low"
+ ],
+ "T1608.005": [
+  "Reconnaissance",
+  "Stage Capabilities: SEO Poisoning",
+  "low"
+ ],
+ "T1609": [
+  "Execution",
+  "Container Administration Command",
+  "high"
+ ],
+ "T1610": [
+  "Execution",
+  "Deploy Container",
+  "medium"
+ ],
+ "T1611": [
+  "Privilege Escalation",
+  "Escape to Host",
+  "critical"
+ ],
+ "T1612": [
+  "Defense Evasion",
+  "Build Image on Host",
+  "medium"
+ ],
+ "T1613": [
+  "Discovery",
+  "Container and Resource Discovery",
+  "medium"
+ ],
+ "T1614": [
+  "Discovery",
+  "System Location Discovery",
+  "low"
+ ],
+ "T1614.001": [
+  "Discovery",
+  "System Location Discovery: System Language Discovery",
+  "low"
+ ],
+ "T1615": [
+  "Discovery",
+  "Group Policy Discovery",
+  "low"
+ ],
+ "T1619": [
+  "Discovery",
+  "Cloud Storage Object Discovery",
+  "low"
+ ],
+ "T1620": [
+  "Defense Evasion",
+  "Reflective Code Loading",
+  "high"
+ ],
+ "T1621": [
+  "Credential Access",
+  "Multi-Factor Authentication Request Generation",
+  "medium"
+ ],
+ "T1622": [
+  "Defense Evasion",
+  "Debugger Evasion",
+  "high"
+ ],
+ "T1647": [
+  "Defense Evasion",
+  "Plist File Modification",
+  "low"
+ ],
+ "T1648": [
+  "Execution",
+  "Serverless Execution",
+  "medium"
+ ],
+ "T1649": [
+  "Credential Access",
+  "Steal or Forge Authentication Certificates",
+  "high"
+ ],
+ "T1650": [
+  "Initial Access",
+  "Acquire Access",
+  "medium"
+ ],
+ "T1651": [
+  "Execution",
+  "Cloud Administration Command",
+  "high"
+ ],
+ "T1652": [
+  "Discovery",
+  "Device Driver Discovery",
+  "low"
+ ],
+ "T1653": [
+  "Defense Evasion",
+  "Power Settings",
+  "low"
+ ],
+ "T1654": [
+  "Defense Evasion",
+  "Log Enumeration",
+  "low"
+ ],
+ "T1655": [
+  "Defense Evasion",
+  "Match Aggregator",
+  "medium"
+ ],
+ "T1656": [
+  "Defense Evasion",
+  "Impersonation",
+  "medium"
+ ],
+ "T1657": [
+  "Defense Evasion",
+  "Financial Theft",
+  "high"
+ ],
+ "T1659": [
+  "Initial Access",
+  "Content Injection",
+  "medium"
+ ],
+ "T1663": [
+  "Initial Access",
+  "Remote Access Software",
+  "medium"
+ ],
+ "T1665": [
+  "Command and Control",
+  "Hide Infrastructure",
+  "low"
+ ]
+}
